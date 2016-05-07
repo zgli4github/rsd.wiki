@@ -1,0 +1,2 @@
+Welcome to the rsd wiki!
+This project is about a new method to measure the anisotropic clustering of large galaxy samples. According to the well known cosmological principle, our universe is isotropic and homogeneous in large scales. In reality, we only know the distance information from redshift of spectrum of galaxies, which are due to the expansion of our universe. However, peculiar velocities of galaxies will also contribute to the redshift of that galaxy, so 
